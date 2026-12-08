@@ -1,10 +1,10 @@
-# Hệ thống Xếp hàng & Gọi số Thông minh QMS (`v2.2.0` — Freemium)
+# Hệ thống Xếp hàng & Gọi số Thông minh QMS (`v2.2.1` — Freemium)
 
 Giải pháp xếp hàng điện tử **Zero-Dependency** đóng gói trong **1 tệp thực thi duy nhất** (SQLite tích hợp, giao diện Web realtime, đa ngôn ngữ **Việt – Anh (`vi` / `en`)**, tự phát âm thanh tiếng Việt 3 miền Bắc/Trung/Nam & tiếng Anh quốc tế, in phiếu nhiệt trực tiếp không cần cài CSDL ngoài).
 
 **Dùng thử ngay không cần chờ cấp key**:
 - **Miễn phí Gọi số Trọn đời**: `1` Đơn vị, tối đa `8` Quầy, `10` Dịch vụ, `2` Bảng TV hiển thị, lịch sử `7` ngày, in nhiệt QZ Tray ESC/POS và giọng đọc TTS đa ngôn ngữ.
-- **Tặng sẵn 30 ngày Full Pro** ngay khi cài đặt: trải nghiệm toàn bộ Kiosk Thu ngân tự động (**VietQR VND** nội địa & **PayPal USD** xuyên biên giới), Hàng đợi ảo di động (dự báo thời gian chờ EWMA, chuông báo trước lượt, hoãn 2 vị trí), Liên thông Đa đơn vị, Đặt lịch hẹn & Khảo sát hài lòng.
+- **Tặng sẵn 30 ngày Full Pro** ngay khi cài đặt: trải nghiệm toàn bộ Kiosk Thu ngân tự động (**VietQR VND** nội địa gồm SePay `SEVQR` VietinBank & **PayPal USD** xuyên biên giới), Hàng đợi ảo di động (dự báo thời gian chờ EWMA, chuông báo trước lượt, hoãn 2 vị trí), Liên thông Đa đơn vị, Đặt lịch hẹn & Khảo sát hài lòng.
 - **Thân thiện khách Quốc tế**: Khi chọn ngôn ngữ khác tiếng Việt (`en`), hệ thống tự động ẩn quét/nhập CCCD và chuyển luồng thanh toán sang PayPal USD.
 - **Hạ cánh an toàn**: Sau 30 ngày dùng thử Pro, hệ thống tự chuyển về bản Miễn phí Trọn đời (8 quầy vẫn gọi số bình thường, không khóa máy). Nâng cấp/gia hạn Pro tự động 24/7 qua VietQR / PayPal tại **https://get.301258.xyz/gia-han**.
 
@@ -14,9 +14,9 @@ Giải pháp xếp hàng điện tử **Zero-Dependency** đóng gói trong **1 
 
 ### Cách A — Tải gói Portable Offline Đầy đủ (Khuyên dùng khi cài thử hoặc máy nội bộ)
 
-Bao gồm sẵn chương trình `v2.2.0` (`build 2026120803`), hơn **3.300 tệp âm thanh 3 miền Bắc/Trung/Nam offline**, chứng chỉ QZ Tray, toàn bộ script khởi chạy/sao lưu và hướng dẫn sử dụng:
+Bao gồm sẵn chương trình `v2.2.1` (`build 2026120804`), hơn **3.300 tệp âm thanh 3 miền Bắc/Trung/Nam offline**, chứng chỉ QZ Tray, toàn bộ script khởi chạy/sao lưu và hướng dẫn sử dụng:
 
-| Hệ điều hành | Tải trực tiếp (GitHub Release `v2.2.0`) | Cách khởi chạy nhanh |
+| Hệ điều hành | Tải trực tiếp (GitHub Release `v2.2.1`) | Cách khởi chạy nhanh |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 / Server (64-bit)** | [**QMS-Freemium-Windows-x64.zip**](https://github.com/qwzxcv12/QMS-1.0/releases/latest/download/QMS-Freemium-Windows-x64.zip) | Giải nén vào `C:\QMS_Mini\` → Nhấp đúp `START_QMS.bat` |
 | **Linux 64-bit (Ubuntu / Debian / CentOS)** | [**QMS-Freemium-Linux-x64.tar.gz**](https://github.com/qwzxcv12/QMS-1.0/releases/latest/download/QMS-Freemium-Linux-x64.tar.gz) | Giải nén vào `~/QMS_Mini/` → Chạy `./START_QMS.sh` |
