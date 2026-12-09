@@ -1,5 +1,7 @@
 # Hướng dẫn Triển khai QMS Freemium trên Windows (10 / 11 / Server x64)
 
+> 🌐 **Ngôn ngữ / Language / 语言**: **🇻🇳 Tiếng Việt** | [🇬🇧 English](en/WINDOWS_GUIDE.md) | [🇨🇳 简体中文](zh/WINDOWS_GUIDE.md) • [⬅ Trang chủ](../README.md)
+
 ## Cách 1 — Cài đặt tự động 1 chạm (Khuyên dùng)
 
 1. Tải tệp [**CAI_DAT_QMS_WINDOWS.bat**](https://github.com/qwzxcv12/QMS-1.0/releases/latest/download/CAI_DAT_QMS_WINDOWS.bat) (hoặc tải trực tiếp từ [https://get.301258.xyz/?edition=freemium](https://get.301258.xyz/?edition=freemium)).

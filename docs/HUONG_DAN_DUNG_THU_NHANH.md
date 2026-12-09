@@ -1,5 +1,7 @@
 # Hướng dẫn Dùng thử Nhanh QMS Freemium trong 5 Phút
 
+> 🌐 **Ngôn ngữ / Language / 语言**: **🇻🇳 Tiếng Việt** | [🇬🇧 English](en/QUICK_START.md) | [🇨🇳 简体中文](zh/QUICK_START.md) • [⬅ Trang chủ](../README.md)
+
 Tài liệu này giúp bạn trải nghiệm toàn bộ luồng vận hành từ lúc khởi tạo dữ liệu mẫu đến gọi số, phát loa 3 miền, hàng đợi ảo trên điện thoại và Kiosk Thu ngân VietQR.
 
 ---
@@ -54,7 +56,7 @@ Mở 3 tab trình duyệt (hoặc 3 thiết bị khác nhau trong cùng mạng W
 
 1. Vào **Quản trị CMS (`http://localhost:8008/admin`) → Cài đặt (`/admin/settings`)**, cấu hình mã ngân hàng (Bank BIN), số tài khoản và tên chủ tài khoản nhận VietQR.
 2. Vào **Quản lý Dịch vụ**, nhập **Giá tiền (`price_vnd > 0`)** cho một dịch vụ cần thu phí trước khi cấp số.
-3. Quay lại màn hình **Kiosk (`/kiosk/unit/1`)** và chọn dịch vụ có thu phí: Kiosk tự động hiển thị **mã QR VietQR động đúng số tiền và mã tham chiếu**, tự chuyển sang cấp số ngay khi nhận webhook thanh toán (hoặc admin bấm xác nhận thủ công trong CMS).
+3. Quay lại màn hình **Kiosk (`/kiosk/unit/1`)** và chọn dịch vụ có thu phí: Kiosk tự động hiển thị **mã QR VietQR động đúng số tiền và mã tham chiếu** (hỗ trợ cả VietQR VND nội địa qua SePay `SEVQR` và PayPal USD cho khách quốc tế), tự chuyển sang cấp số ngay khi nhận webhook thanh toán (hoặc admin bấm xác nhận thủ công trong CMS).
 
 ---
 

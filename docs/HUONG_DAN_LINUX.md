@@ -1,5 +1,7 @@
 # Hướng dẫn Triển khai QMS Freemium trên Linux 64-bit
 
+> 🌐 **Ngôn ngữ / Language / 语言**: **🇻🇳 Tiếng Việt** | [🇬🇧 English](en/LINUX_GUIDE.md) | [🇨🇳 简体中文](zh/LINUX_GUIDE.md) • [⬅ Trang chủ](../README.md)
+
 Hỗ trợ Ubuntu, Debian, Linux Mint, CentOS, Rocky Linux và mọi bản phân phối Linux `x86_64` (binary biên dịch tĩnh **musl**, không phụ thuộc phiên bản GLIBC của hệ điều hành).
 
 ---
@@ -36,7 +38,7 @@ Script tự động cài vào **`/opt/qms-mini`**, mở Firewall (UFW / firewall
      ```bash
      sudo ./SETUP_LINUX.sh
      ```
-   - Xem nhật ký hệ thống khi đang chạy ngam:
+   - Xem nhật ký hệ thống khi đang chạy ngầm:
      ```bash
      journalctl -u qms-mini -f
      ```

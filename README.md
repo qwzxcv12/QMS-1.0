@@ -1,5 +1,7 @@
 # Hệ thống Xếp hàng & Gọi số Thông minh QMS (`v2.2.1` — Freemium)
 
+> 🌐 **Ngôn ngữ / Language / 语言**: **🇻🇳 Tiếng Việt** | [🇬🇧 English](README.en.md) | [🇨🇳 简体中文](README.zh.md)
+
 Giải pháp xếp hàng điện tử **Zero-Dependency** đóng gói trong **1 tệp thực thi duy nhất** (SQLite tích hợp, giao diện Web realtime, đa ngôn ngữ **Việt – Anh (`vi` / `en`)**, tự phát âm thanh tiếng Việt 3 miền Bắc/Trung/Nam & tiếng Anh quốc tế, in phiếu nhiệt trực tiếp không cần cài CSDL ngoài).
 
 **Dùng thử ngay không cần chờ cấp key**:

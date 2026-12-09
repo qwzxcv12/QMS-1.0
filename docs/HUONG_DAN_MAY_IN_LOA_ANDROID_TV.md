@@ -1,8 +1,10 @@
 # Hướng dẫn Máy in nhiệt (QZ Tray), Loa Phát thanh & Android TV (`.apk`)
 
+> 🌐 **Ngôn ngữ / Language / 语言**: **🇻🇳 Tiếng Việt** | [🇬🇧 English](en/PRINTER_AUDIO_ANDROID_TV.md) | [🇨🇳 简体中文](zh/PRINTER_AUDIO_ANDROID_TV.md) • [⬅ Trang chủ](../README.md)
+
 ## 1. In phiếu nhiệt trực tiếp tại Kiosk & Quầy qua QZ Tray (Không hiện hộp thoại hỏi)
 
-Gói Miễn phí Trọn đời mở đầy đủ chứng năng in nhiệt ESC/POS 58mm/80mm qua QZ Tray.
+Gói Miễn phí Trọn đời mở đầy đủ chức năng in nhiệt ESC/POS 58mm/80mm qua QZ Tray.
 
 ### Bước 1: Cài đặt QZ Tray
 - Tải QZ Tray v2.3 từ cổng cài đặt **https://get.301258.xyz** (Tab `4. Máy quầy, máy in & loa`).
